@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Motivasi & Tips Belajar - Tugas Sistem Informasi</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#4F46E5',
+                        secondary: '#06B6D4',
+                        accent: '#F97316',
+                        dark: '#1E293B',
+                        light: '#F8FAFC',
+                        soft: '#EFF6FF',
+                    },
+                    fontFamily: {
+                        sans: ['Poppins', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+        @layer utilities {
+            .content-auto { content-visibility: auto; }
+            .text-shadow { text-shadow: 0 2px 8px rgba(0,0,0,0.15); }
+            .card-hover { @apply transition-all duration-300 hover:shadow-xl hover:-translate-y-2 hover:border-primary; }
+            .gradient-text { @apply bg-clip-text text-transparent bg-gradient-to-r from-primary to-secondary; }
+            .gradient-bg { @apply bg-gradient-to-r from-primary via-secondary to-accent; }
+            .scroll-mt { scroll-margin-top: 80px; }
+        }
+    </style>
+</head>
+<body class="font-sans bg-gradient-to-br from-soft to-blue-50 text-dark min-h-screen flex flex-col">
+    <!-- Navigasi -->
+    <nav class="gradient-bg text-white py-4 px-6 sticky top-0 z-50 shadow-lg">
+        <div class="container mx-auto flex flex-col md:flex-row justify-between items-center">
+            <div class="flex items-center mb-3 md:mb-0">
+                <i class="fa fa-graduation-cap text-3xl mr-3"></i>
+                <h1 class="text-xl font-bold text-shadow">Semangat Belajar & Berprestasi</h1>
+            </div>
+            <div class="flex gap-8">
+                <a href="#kelompok" class="hover:text-yellow-300 transition-all font-medium flex items-center gap-1"><i class="fa fa-users"></i> Kelompok</a>
+                <a href="#motivasi" class="hover:text-yellow-300 transition-all font-medium flex items-center gap-1"><i class="fa fa-quote-left"></i> Motivasi</a>
+                <a href="#tips" class="hover:text-yellow-300 transition-all font-medium flex items-center gap-1"><i class="fa fa-lightbulb-o"></i> Tips Belajar</a>
+                <a href="#tentang" class="hover:text-yellow-300 transition-all font-medium flex items-center gap-1"><i class="fa fa-info-circle"></i> Tentang</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Bagian Utama -->
+    <main class="flex-grow container mx-auto px-4 py-10">
+        <!-- Bagian Selamat Datang -->
+        <section class="mb-12 text-center py-10">
+            <h2 class="text-[clamp(2rem,4vw,3.5rem)] font-bold gradient-text mb-5 text-shadow">Selamat Datang di Pusat Semangat Belajar</h2>
+            <p class="text-gray-700 max-w-3xl mx-auto text-lg leading-relaxed">Kumpulan kata-kata bijak dari tokoh terkenal dunia dan Indonesia, serta panduan cara belajar efektif untuk mendukung perjalanan suksesmu. Dibuat dengan penuh semangat sebagai tugas mata kuliah Sistem Informasi.</p>
+        </section>
+
+        <!-- BAGIAN ANGGOTA KELOMPOK & DOSEN (DIPERBAIKI: KELOMPOK 2 & TAMPILAN LEBIH MENARIK) -->
+        <section id="kelompok" class="mb-20 scroll-mt">
+            <div class="text-center mb-10">
+                <i class="fa fa-users text-5xl text-primary mb-3"></i>
+                <h2 class="text-3xl font-bold gradient-text">Data Kelompok & Dosen Pengampu</h2>
+                <div class="w-24 h-1 gradient-bg mx-auto rounded-full mt-2"></div>
+            </div>
+            
+            <div class="bg-white/80 backdrop-blur-md rounded-2xl shadow-2xl p-8 md:p-10 max-w-5xl mx-auto border-2 border-primary/10">
+                <div class="mb-10 text-center">
+                    <h3 class="text-2xl font-bold text-primary mb-6">👥 KELOMPOK 2</h3>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4 text-left">
+                        <div class="flex items-center gap-3 bg-soft p-3 rounded-lg shadow-sm hover:shadow-md transition-shadow">
+                            <i class="fa fa-user-circle text-secondary text-xl"></i>
+                            <span class="font-medium">Haviza Septiya Cahyani</span>
+                        </div>
+                        <div class="flex items-center gap-3 bg-soft p-3 rounded-lg shadow-sm hover:shadow-md transition-shadow">
+                            <i class="fa fa-user-circle text-secondary text-xl"></i>
+                            <span class="font-medium">Mega Aprilia</span>
+                        </div>
+                        <div class="flex items-center gap-3 bg-soft p-3 rounded-lg shadow-sm hover:shadow-md transition-shadow">
+                            <i class="fa fa-user-circle text-secondary text-xl"></i>
+                            <span class="font-medium">Rizqonul Hayati</span>
+                        </div>
+                        <div class="flex items-center gap-3 bg-soft p-3 rounded-lg shadow-sm hover:shadow-md transition-shadow">
+                            <i class="fa fa-user-circle text-secondary text-xl"></i>
+                            <span class="font-medium">Wirda Tri Utari</span>
+                        </div>
+                        <div class="flex items-center gap-3 bg-soft p-3 rounded-lg shadow-sm hover:shadow-md transition-shadow">
+                            <i class="fa fa-user-circle text-secondary text-xl"></i>
+                            <span class="font-medium">Rinal Rivaldo</span>
+                        </div>
+                        <div class="flex items-center gap-3 bg-soft p-3 rounded-lg shadow-sm hover:shadow-md transition-shadow">
+                            <i class="fa fa-user-circle text-secondary text-xl"></i>
+                            <span class="font-medium">Hatoguan Siregar</span>
+                        </div>
+                        <div class="flex items-center gap-3 bg-soft p-3 rounded-lg shadow-sm hover:shadow-md transition-shadow">
+                            <i class="fa fa-user-circle text-secondary text-xl"></i>
+                            <span class="font-medium">Khafidatun Nafisah</span>
+                        </div>
+                        <div class="flex items-center gap-3 bg-soft p-3 rounded-lg shadow-sm hover:shadow-md transition-shadow">
+                            <i class="fa fa-user-circle text-secondary text-xl"></i>
+                            <span class="font-medium">Trio Jatmiko</span>
+                        </div>
+                        <div class="flex items-center gap-3 bg-soft p-3 rounded-lg shadow-sm hover:shadow-md transition-shadow">
+                            <i class="fa fa-user-circle text-secondary text-xl"></i>
+                            <span class="font-medium">Eldia Khairunnisa</span>
+                        </div>
+                        <div class="flex items-center gap-3 bg-soft p-3 rounded-lg shadow-sm hover:shadow-md transition-shadow">
+                            <i class="fa fa-user-circle text-secondary text-xl"></i>
+                            <span class="font-medium">Aulia Marsela</span>
+                        </div>
+                        <div class="flex items-center gap-3 bg-soft p-3 rounded-lg shadow-sm hover:shadow-md transition-shadow">
+                            <i class="fa fa-user-circle text-secondary text-xl"></i>
+                            <span class="font-medium">M. Ridho Adrian</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pt-6 border-t-2 border-dashed border-primary/20 text-center">
+                    <h3 class="text-2xl font-bold text-accent mb-4">🎓 Dosen Pengampu</h3>
+                    <div class="inline-flex items-center justify-center gap-3 bg-gradient-to-r from-secondary/10 to-accent/10 px-8 py-4 rounded-full shadow-md border border-secondary/20">
+                        <i class="fa fa-graduation-cap text-accent text-2xl"></i>
+                        <span class="font-semibold text-xl text-dark">Dr. Hamirul S.T., M.Pd</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bagian Kata Motivasi -->
+        <section id="motivasi" class="mb-20 scroll-mt">
+            <div class="text-center mb-10">
+                <i class="fa fa-quote-left text-5xl text-primary mb-3"></i>
+                <h2 class="text-3xl font-bold gradient-text">Kata-Kata Motivasi</h2>
+                <div class="w-24 h-1 gradient-bg mx-auto rounded-full mt-2"></div>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
+                <!-- Kartu Motivasi 1 -->
+                <div class="bg-white rounded-2xl shadow-lg p-7 card-hover border-l-4 border-primary relative overflow-hidden">
+                    <div class="absolute -right-4 -bottom-4 text-primary/10 text-8xl font-bold">"</div>
+                    <p class="text-gray-700 italic mb-5 relative z-10 text-lg">“Keberhasilan bukanlah milik orang yang pintar, tapi milik mereka yang senantiasa berusaha.”</p>
+                    <p class="text-right font-bold text-primary relative z-10">- B.J. Habibie</p>
+                </div>
+
+                <!-- Kartu Motivasi 2 -->
+                <div class="bg-white rounded-2xl shadow-lg p-7 card-hover border-l-4 border-secondary relative overflow-hidden">
+                    <div class="absolute -right-4 -bottom-4 text-secondary/10 text-8xl font-bold">"</div>
+                    <p class="text-gray-700 italic mb-5 relative z-10 text-lg">“Belajarlah mengucap syukur dari hal hal baik dihidupmu. Belajarlah menjadi kuat dari hal-hal buruk dihidupmu.”</p>
+                    <p class="text-right font-bold text-secondary relative z-10">- B.J. Habibie</p>
+                </div>
+
+                <!-- Kartu Motivasi 3 -->
+                <div class="bg-white rounded-2xl shadow-lg p-7 card-hover border-l-4 border-accent relative overflow-hidden">
+                    <div class="absolute -right-4 -bottom-4 text-accent/10 text-8xl font-bold">"</div>
+                    <p class="text-gray-700 italic mb-5 relative z-10 text-lg">“Semua ada waktunya, jangan membandingkan hidupmu dengan orang lain. Tidak ada perbandingan antara matahari dan bulan, mereka bersinar saat waktunya tiba”</p>
+                    <p class="text-right font-bold text-accent relative z-10">- B.J. Habibie</p>
+                </div>
+
+                <!-- Kartu Motivasi 4 -->
+                <div class="bg-white rounded-2xl shadow-lg p-7 card-hover border-l-4 border-primary relative overflow-hidden">
+                    <div class="absolute -right-4 -bottom-4 text-primary/10 text-8xl font-bold">"</div>
+                    <p class="text-gray-700 italic mb-5 relative z-10 text-lg">"Banyak hal yang bisa, tetapi satu-satunya yang benar-benar dapat menjatuhkanmu adalah sikapmu sendiri."</p>
+                    <p class="text-right font-bold text-primary relative z-10">- B.J. Habibie</p>
+                </div>
+
+                <!-- Kartu Motivasi 5 -->
+                <div class="bg-white rounded-2xl shadow-lg p-7 card-hover border-l-4 border-secondary relative overflow-hidden">
+                    <div class="absolute -right-4 -bottom-4 text-secondary/10 text-8xl font-bold">"</div>
+                    <p class="text-gray-700 italic mb-5 relative z-10 text-lg">"Jangan takut jatuh, karena yang tidak pernah memanjatlah yang tidak pernah jatuh."</p>
+                    <p class="text-right font-bold text-secondary relative z-10">- Buya Hamka</p>
+                </div>
+
+                <!-- Kartu Motivasi 6 -->
+                <div class="bg-white rounded-2xl shadow-lg p-7 card-hover border-l-4 border-accent relative overflow-hidden">
+                    <div class="absolute -right-4 -bottom-4 text-accent/10 text-8xl font-bold">"</div>
+                    <p class="text-gray-700 italic mb-5 relative z-10 text-lg">"Kalau kita keras terhadap diri kita, dunia akan lunak kepada kita. Tapi bila kita lemah terhadap diri kita, maka dunia akan keras kepada kita."</p>
+                    <p class="text-right font-bold text-accent relative z-10">- Susilo Bambang Yudhoyono</p>
+                </div>
+
+                <!-- Kartu Motivasi 7 -->
+                <div class="bg-white rounded-2xl shadow-lg p-7 card-hover border-l-4 border-primary relative overflow-hidden">
+                    <div class="absolute -right-4 -bottom-4 text-primary/10 text-8xl font-bold">"</div>
+                    <p class="text-gray-700 italic mb-5 relative z-10 text-lg">"Sesuatu yang indah akan lahir dari kerja keras yang terus menerus, setelah melewati beberapa titik kegagalan."</p>
+                    <p class="text-right font-bold text-primary relative z-10">- Susilo Bambang Yudhoyono</p>
+                </div>
+
+                <!-- Kartu Motivasi 8 -->
+                <div class="bg-white rounded-2xl shadow-lg p-7 card-hover border-l-4 border-secondary relative overflow-hidden">
+                    <div class="absolute -right-4 -bottom-4 text-secondary/10 text-8xl font-bold">"</div>
+                    <p class="text-gray-700 italic mb-5 relative z-10 text-lg">"Ujian adalah gerbang kehidupan. Songsong dan atasi ujian ini untuk hidup lebih baik."</p>
+                    <p class="text-right font-bold text-secondary relative z-10">- Susilo Bambang Yudhoyono</p>
+                </div>
+
+                <!-- Kartu Motivasi 9 -->
+                <div class="bg-white rounded-2xl shadow-lg p-7 card-hover border-l-4 border-accent relative overflow-hidden">
+                    <div class="absolute -right-4 -bottom-4 text-accent/10 text-8xl font-bold">"</div>
+                    <p class="text-gray-700 italic mb-5 relative z-10 text-lg">"Bila kaum muda yang telah belajar di sekolah dan menganggap dirinya terlalu tinggi dan pintar untuk melebur dengan masyarakat yang bekerja dengan cangkul dan hanya memiliki cita-cita yang sederhana, maka lebih baik pendidikan itu tidak diberikan sama sekali.”</p>
+                    <p class="text-right font-bold text-accent relative z-10">- Tan Malaka</p>
+                </div>
+
+                <!-- Kartu Motivasi 10 -->
+                <div class="bg-white rounded-2xl shadow-lg p-7 card-hover border-l-4 border-primary relative overflow-hidden">
+                    <div class="absolute -right-4 -bottom-4 text-primary/10 text-8xl font-bold">"</div>
+                    <p class="text-gray-700 italic mb-5 relative z-10 text-lg">"Hanya pendidikan yang bisa menyelamatkan masa depan, tanpa pendidikan Indonesia tak mungkin bertahan."</p>
+                    <p class="text-right font-bold text-primary relative z-10">- Najwa Shihab</p>
+                </div>
+
+                <!-- Kartu Motivasi 11 -->
+                <div class="bg-white rounded-2xl shadow-lg p-7 card-hover border-l-4 border-secondary relative overflow-hidden">
+                    <div class="absolute -right-4 -bottom-4 text-secondary/10 text-8xl font-bold">"</div>
+                    <p class="text-gray-700 italic mb-5 relative z-10 text-lg">"Hidup itu seperti bersepeda. Jika ingin menjaga keseimbanganmu, kamu harus terus bergerak maju."</p>
+                    <p class="text-right font-bold text-secondary relative z-10">- Albert Einstein</p>
+                </div>
+
+                <!-- Kartu Motivasi 12 -->
+                <div class="bg-white rounded-2xl shadow-lg p-7 card-hover border-l-4 border-accent relative overflow-hidden">
+                    <div class="absolute -right-4 -bottom-4 text-accent/10 text-8xl font-bold">"</div>
+                    <p class="text-gray-700 italic mb-5 relative z-10 text-lg">“Nilai bukan segalanya, tapi ilmu adalah segalanya. Kuliah bukan cuma soal dapat ijazah, tapi soal membentuk pola pikir, karakter, dan kemampuan untuk berguna bagi orang banyak.”</p>
+                    <p class="text-right font-bold text-accent relative z-10">- Gilang Ramadhan</p>
+                </div>
+
+                <!-- Kartu Motivasi 13 -->
+                <div class="bg-white rounded-2xl shadow-lg p-7 card-hover border-l-4 border-primary relative overflow-hidden">
+                    <div class="absolute -right-4 -bottom-4 text-primary/10 text-8xl font-bold">"</div>
+                    <p class="text-gray-700 italic mb-5 relative z-10 text-lg">“Orang sukses bukan orang yang tidak pernah gagal, tapi orang yang tidak pernah berhenti mencoba. Jangan malu jatuh, tapi malulah kalau kamu diam saja di tempat yang sama.”</p>
+                    <p class="text-right font-bold text-primary relative z-10">- Fajar Nugraha</p>
+                </div>
+
+                <!-- Kartu Motivasi 14 -->
+                <div class="bg-white rounded-2xl shadow-lg p-7 card-hover border-l-4 border-secondary relative overflow-hidden">
+                    <div class="absolute -right-4 -bottom-4 text-secondary/10 text-8xl font-bold">"</div>
+                    <p class="text-gray-700 italic mb-5 relative z-10 text-lg">Keberhasilan adalah kemampuan untuk melewati dan mengatasi dari satu kegagalan ke kegagalan berikutnya tanpa kehilangan semangat.</p>
+                    <p class="text-right font-bold text-secondary relative z-10">- Winston Churchill</p>
+                </div>
+
+                <!-- Kartu Motivasi 15 -->
+                <div class="bg-white rounded-2xl shadow-lg p-7 card-hover border-l-4 border-accent relative overflow-hidden">
+                    <div class="absolute -right-4 -bottom-4 text-accent/10 text-8xl font-bold">"</div>
+                    <p class="text-gray-700 italic mb-5 relative z-10 text-lg">Lebih baik bertempur dan kalah daripada tidak pernah bertempur sama sekali.</p>
+                    <p class="text-right font-bold text-accent relative z-10">- Arthur Hugh Clough</p>
+                </div>
+
+                <!-- Kartu Motivasi 16 -->
+                <div class="bg-white rounded-2xl shadow-lg p-7 card-hover border-l-4 border-primary relative overflow-hidden">
+                    <div class="absolute -right-4 -bottom-4 text-primary/10 text-8xl font-bold">"</div>
+                    <p class="text-gray-700 italic mb-5 relative z-10 text-lg">"Masa depan bergantung pada apa yang kamu lakukan hari ini."</p>
+                    <p class="text-right font-bold text-primary relative z-10">- Mahatma Gandhi</p>
+                </div>
+
+                <!-- Kartu Motivasi 17 -->
+                <div class="bg-white rounded-2xl shadow-lg p-7 card-hover border-l-4 border-secondary relative overflow-hidden">
+                    <div class="absolute -right-4 -bottom-4 text-secondary/10 text-8xl font-bold">"</div>
+                    <p class="text-gray-700 italic mb-5 relative z-10 text-lg">"Saya tidak gagal. Saya hanya menemukan 10.000 cara yang tidak berhasil."</p>
+                    <p class="text-right font-bold text-secondary relative z-10">- Thomas Edison</p>
+                </div>
+
+                <!-- Kartu Motivasi 18 -->
+                <div class="bg-white rounded-2xl shadow-lg p-7 card-hover border-l-4 border-accent relative overflow-hidden">
+                    <div class="absolute -right-4 -bottom-4 text-accent/10 text-8xl font-bold">"</div>
+                    <p class="text-gray-700 italic mb-5 relative z-10 text-lg">"Satu-satunya cara untuk melakukan pekerjaan hebat adalah mencintai apa yang kamu kerjakan."</p>
+                    <p class="text-right font-bold text-accent relative z-10">- Steve Jobs</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bagian Tips Belajar -->
+        <section id="tips" class="mb-20 scroll-mt">
+            <div class="text-center mb-10">
+                <i class="fa fa-lightbulb-o text-5xl text-primary mb-3"></i>
+                <h2 class="text-3xl font-bold gradient-text">Tips Belajar Efektif</h2>
+                <div class="w-24 h-1 gradient-bg mx-auto rounded-full mt-2"></div>
+            </div>
+
+            <div class="bg-white/80 backdrop-blur-md rounded-2xl shadow-2xl p-8 md:p-10 border-2 border-secondary/10">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div class="space-y-6">
+                        <div class="flex items-start gap-4 group">
+                            <span class="gradient-bg text-white font-bold rounded-full w-10 h-10 flex items-center justify-center flex-shrink-0 mt-1 shadow-md group-hover:scale-110 transition-transform">1</span>
+                            <div>
+                                <h3 class="font-semibold text-xl text-dark mb-1">Buat Jadwal Belajar Teratur</h3>
+                                <p class="text-gray-600">Tentukan waktu khusus setiap hari untuk belajar, konsistensi lebih penting daripada durasi yang lama namun tidak teratur.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start gap-4 group">
+                            <span class="gradient-bg text-white font-bold rounded-full w-10 h-10 flex items-center justify-center flex-shrink-0 mt-1 shadow-md group-hover:scale-110 transition-transform">2</span>
+                            <div>
+                                <h3 class="font-semibold text-xl text-dark mb-1">Pahami Bukan Hanya Menghafal</h3>
+                                <p class="text-gray-600">Pelajari konsep dasar dan hubungkan materi dengan pengetahuan yang sudah dimiliki agar ingatan lebih awet dan mudah diterapkan.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start gap-4 group">
+                            <span class="gradient-bg text-white font-bold rounded-full w-10 h-10 flex items-center justify-center flex-shrink-0 mt-1 shadow-md group-hover:scale-110 transition-transform">3</span>
+                            <div>
+                                <h3 class="font-semibold text-xl text-dark mb-1">Ciptakan Lingkungan Belajar Nyaman</h3>
+                                <p class="text-gray-600">Pilih tempat yang tenang, pencahayaan cukup, jauh dari gangguan agar bisa fokus sepenuhnya pada materi yang dipelajari.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start gap-4 group">
+                            <span class="gradient-bg text-white font-bold rounded-full w-10 h-10 flex items-center justify-center flex-shrink-0 mt-1 shadow-md group-hover:scale-110 transition-transform">4</span>
+                            <div>
+                                <h3 class="font-semibold text-xl text-dark mb-1">Gunakan Metode Belajar Aktif</h3>
+                                <p class="text-gray-600">Buat catatan ringkas, tanya jawab dengan diri sendiri, atau ajarkan materi ke orang lain untuk menguji pemahamanmu.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="space-y-6">
+                        <div class="flex items-start gap-4 group">
+                            <span class="gradient-bg text-white font-bold rounded-full w-10 h-10 flex items-center justify-center flex-shrink-0 mt-1 shadow-md group-hover:scale-110 transition-transform">5</span>
+                            <div>
+                                <h3 class="font-semibold text-xl text-dark mb-1">Istirahat Secara Berkala</h3>
+                                <p class="text-gray-600">Gunakan teknik seperti metode Pomodoro (belajar 25 menit, istirahat 5 menit) agar otak tetap segar dan tidak cepat lelah.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start gap-4 group">
+                            <span class="gradient-bg text-white font-bold rounded-full w-10 h-10 flex items-center justify-center flex-shrink-0 mt-1 shadow-md group-hover:scale-110 transition-transform">6</span>
+                            <div>
+                                <h3 class="font-semibold text-xl text-dark mb-1">Tinjau Ulang Materi Secara Rutin</h3>
+                                <p class="text-gray-600">Lakukan pengulangan materi yang sudah dipelajari secara berkala agar masuk ke dalam ingatan jangka panjang.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start gap-4 group">
+                            <span class="gradient-bg text-white font-bold rounded-full w-10 h-10 flex items-center justify-center flex-shrink-0 mt-1 shadow-md group-hover:scale-110 transition-transform">7</span>
+                            <div>
+                                <h3 class="font-semibold text-xl text-dark mb-1">Kelola Stres dan Tetap Semangat</h3>
+                                <p class="text-gray-600">Ingatlah kata-kata motivasi ini saat merasa lelah atau putus asa, ingat tujuan akhir yang ingin kamu capai.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start gap-4 group">
+                            <span class="gradient-bg text-white font-bold rounded-full w-10 h-10 flex items-center justify-center flex-shrink-0 mt-1 shadow-md group-hover:scale-110 transition-transform">8</span>
+                            <div>
+                                <h3 class="font-semibold text-xl text-dark mb-1">Berani Bertanya dan Berdiskusi</h3>
+                                <p class="text-gray-600">Jangan ragu bertanya pada dosen atau teman sekelas jika ada materi yang belum dimengerti, diskusi memperdalam pemahaman.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bagian Tentang -->
+        <section id="tentang" class="scroll-mt">
+            <div class="text-center mb-10">
+                <i class="fa fa-info-circle text-5xl text-primary mb-3"></i>
+                <h2 class="text-3xl font-bold gradient-text">Tentang Website Ini</h2>
+                <div class="w-24 h-1 gradient-bg mx-auto rounded-full mt-2"></div>
+            </div>
+            
+            <div class="bg-white/80 backdrop-blur-md rounded-2xl shadow-2xl p-8 md:p-10 max-w-4xl mx-auto text-center border-2 border-primary/10">
+                <p class="text-gray-700 mb-4 text-lg leading-relaxed">Website ini dikembangkan sebagai tugas mata kuliah <strong class="text-primary">Sistem Informasi</strong>, dengan tujuan menerapkan konsep pembuatan antarmuka web yang menarik, responsif, dan bermanfaat bagi pengguna.</p>
+                <p class="text-gray-700 text-lg leading-relaxed">Isi website ini berisi kumpulan kata-kata motivasi dari tokoh-tokoh terkenal Indonesia dan dunia, serta tips belajar yang dirancang untuk memotivasi dan membantu mahasiswa dalam menjalani proses perkuliahan dengan lebih semangat dan efektif.</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="gradient-bg text-white py-8 px-6 mt-16 shadow-2xl">
+        <div class="container mx-auto text-center">
+            <p class="text-xl font-bold">Tugas Mata Kuliah Sistem Informasi - KELOMPOK 2</p>
+            <p class="text-white/80 text-lg mt-2">Dosen Pengampu: Dr. Hamirul S.T., M.Pd</p>
+            <p class="text-white/70 text-sm mt-4">© 2026 - Kumpulan Motivasi & Tips Belajar | Semangat Meraih Mimpi</p>
+        </div>
+    </footer>
+
+    <!-- Tombol Kembali ke Atas -->
+    <button id="backToTop" class="fixed bottom-8 right-8 bg-accent text-white w-14 h-14 rounded-full shadow-2xl flex items-center justify-center opacity-0 invisible transition-all duration-300 hover:scale-110 hover:bg-accent/90">
+        <i class="fa fa-chevron-up text-xl"></i>
+    </button>
+
+    <!-- Skrip Interaktif -->
+    <script>
+        const backToTopBtn = document.getElementById('backToTop');
+        
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 300) {
+                backToTopBtn.classList.remove('opacity-0', 'invisible');
+                backToTopBtn.classList.add('opacity-100', 'visible');
+            } else {
+                backToTopBtn.classList.add('opacity-0', 'invisible');
+                backToTopBtn.classList.remove('opacity-100', 'visible');
+            }
+        });
+
+        backToTopBtn.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) targetElement.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            });
+        });
+    </script>
+</body>
+</html>
